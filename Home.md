@@ -48,9 +48,9 @@ Visual Paradigm is a full CASE (Computer Aided Software Engineering) tool that c
 
 Please watch this video [How to Create Class and Use Case Diagrams using Visual Paradigm](https://www.youtube.com/watch?v=_eiKjYQ99ZM&feature=youtu.be&ab_channel=DerekPeacock)
 
-Below is the UML diagram of my APP-05 code
+### Below is the UML diagram of my APP-05 code
+![](https://github.com/Will-Deeley-CO452/BlueJ-PartA/blob/master/images/My%20images/App05%20UML.PNG)
 
-![UML: Class Diagram]![](https://github.com/Will-Deeley-CO452/BlueJ-PartA/blob/master/images/My%20images/App05%20UML.PNG)
 ## Testing
 
 ### Black Box Testing (10 marks)
@@ -58,8 +58,8 @@ Below is the UML diagram of my APP-05 code
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added |  | |
-| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added |  | |
-| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added |  | |
+| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S10 FE" | Product added |  | |
+| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 9" | Product added |  | |
 | 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |  | |
 | 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added |  | |
 | 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message |  |  |
@@ -75,10 +75,11 @@ Below is the UML diagram of my APP-05 code
 | 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
 | 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
 
-*The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
-
-[Tests 1 to 7.txt]()   
-[Tests 8 to 17.txt]()   
+[app05 Testing](https://github.com/Will-Deeley-CO452/BlueJ-PartA/blob/master/app05-stock/Testing/Testing.txt)
 
 ## Evaluation (10  Marks)
 * Stock manager provide access to the Stock ArrayList
+* Program currently does not output to external file
+* currently a user may inadvertently import the demo stock list during general use, leading to
+*
+*
