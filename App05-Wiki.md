@@ -57,23 +57,23 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 *The student must complete the following black box tests.  The actual product and id can be changed*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added |  | |
-| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S10 FE" | Product added |  | |
-| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 9" | Product added |  | |
-| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added |  | |
-| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added |  | |
-| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message |  |  |
-| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message |  | |
-| 08 | Remove Product | id = 113| Product removed |  | |
-| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message |  | |
-| 10 | Print All Products | Print Chosen | 4 products listed |  | |
-| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 |  | |
-| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message |  | |
-| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 |  | |   
-| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 |  | |   
-| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message |  | |   
-| 16 | Search Product | name = "Samsung" | 1 Product Listed |  | |
-| 17 | Low Stock | amount = 2 | 3 Products Listed |  | |
+| 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added | Product added | |
+| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S10 FE" | Product added |Product added  | |
+| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 9" | Product added | Product added | |
+| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added | Product added | |
+| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added | Product added | |
+| 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message |Error Message  |  |
+| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | Error Message | |
+| 08 | Remove Product | id = 113| Product removed | Product removed | |
+| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message | Error Message | |
+| 10 | Print All Products | Print Chosen | all products listed | All products listed | |
+| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 | quantity increased to 8 | |
+| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message | Error Message  | |
+| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 | quantity reduced to 6 | |   
+| 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 | error message, quantity remains at 6 | quantity uneffected since sale could not be made |   
+| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message | Error Message  | |   
+| 16 | Search Product | name = "Samsung" | 1 Product Listed | 1 Product Listed  | includes demo products. this is intended |
+| 17 | Low Stock | amount = 2 | 3 Products Listed | 12 Products Listed | includes demo products. this is intended |
 
 [app05 Testing](https://github.com/Will-Deeley-CO452/BlueJ-PartA/blob/master/app05-stock/Testing/Testing.txt)
 
@@ -81,5 +81,5 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 * Stock manager provide access to the Stock ArrayList
 * Program currently does not output to external file
 * currently a user may inadvertently import the demo stock list during general use, leading to
-*
-*
+* there is currently no way to add, remove, sell, or deliver multiple different products. making large edits tedious
+* 
