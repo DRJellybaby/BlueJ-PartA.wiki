@@ -82,4 +82,4 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 * Program currently does not output to external file
 * currently a user may inadvertently import the demo stock list during general use, leading to
 * there is currently no way to add, remove, sell, or deliver multiple different products. making large edits tedious
-* 
+* No way to track costs or income
